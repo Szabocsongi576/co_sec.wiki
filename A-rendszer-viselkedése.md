@@ -1,6 +1,5 @@
 Ebben a szekcióban ismertetjük a rendszer funkcióinak viselkedését. Minden egyes use-case-hez tartozik egy szekvencia diagram, valamint egy rövid szöveges leírás, hogy hogyan hajtódnak végre a felhasználói kérések a rendszerben.
 
----
 
 ## Regisztráció
 A regisztráció kérés a felhasználói adatkezelőhöz fut be, majd ezután a felhasználói adatkezelő végrehajtja a regisztrációt.
