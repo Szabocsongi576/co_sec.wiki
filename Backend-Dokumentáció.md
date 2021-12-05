@@ -1,0 +1,1 @@
+Ide kell majd rankni a linket.
