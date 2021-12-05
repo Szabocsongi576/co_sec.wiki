@@ -39,8 +39,11 @@ A navigációt elősegítő osztályok itt találhatóak.
 ### services
 Szervizosztályok a különböző külső folyamatok kiszervezésére.
 
-### **stores**
+### stores
 Ezekben az osztályokban történik az adatok kezelése, vezérlésére. A megjelenítés ezen osztályok tagjaihoz van kapcsolva.
+
+### ui
+Ezek pedig a megjelenítésért felelős osztályok.
 
 
 # Működés
