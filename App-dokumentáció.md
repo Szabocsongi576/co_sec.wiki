@@ -1,6 +1,6 @@
 # Bevezetés
 
-Egy mobilapplikáció elkészítését választottuk a lehetőségek közül. Az alkalmazás Flutter keretrendszerben készült. A keretrendszer egy multiplatform fejlesztési eszköz, amely segítségével mobil, asztali illetve webes felületre is készíthető alkalmazás egyazon kódbázis segítségével. Az egyszerűség kedvéért csak az Android platformra koncentráltunk.
+Egy mobilapplikáció elkészítését választottuk a lehetőségek közül. Az alkalmazás Flutter keretrendszerben készült. A keretrendszer egy multiplatform fejlesztési eszköz, amely segítségével mobil, asztali illetve webes felületre is készíthető alkalmazás egyazon kódbázis segítségével. Az egyszerűség kedvéért csak az Android platformra koncentráltunk. Állapotkezelésre egy fejlettebb technológiát, a mobx könyvtár használatát választottunk, amely az observer mintán alapszik. Az api kommunikációt pedig a dio könyvtárral valósítottuk meg.
 
 # Alkalmazás felépítés
 
@@ -15,8 +15,25 @@ _Flutter projekt felépítése_
 * test: Különböző teszteket tartalmaz.
 * pubspec.yaml: Ebben a fájlban találhatók meg az app különböző metainformációi (pl: függőségek importja, verzió, erőforrások importjai stb.)
 
-## lib
+## Közös kódbázis felépítése
 
+![image](https://user-images.githubusercontent.com/47359412/144765798-65fceded-bccf-4db7-8166-4f23deca0461.png)
+
+_Közös kódbázis felépítése_
+
+### api
+Az _api.dart_ fájl egy afféle összesítő fájl, melyből lekérhetők a specifikus apiosztályok. Ezek az osztályok a _caff_api.dart_ és a _user_api.dart_. A tényleges network kommunikáció ezekben a fájlokban található. Minden fügvény egy neki megfelelő végpontra van bekötve. Az _error_handler.dart_ az esetleges kivételek kezelése céljából egy függvényt tartalmaz, illetve az _api_util.dart_-ban különböző apival kapcsolatos értékek kerülnek eltárolásra. Az interceptors mappában foglalnak helyet az interceptorok. Ezek a konkrét hívások előtt, illetve után lefutó függvényeket implementálnak, lehetőséget biztosítva jelen esetben a bejelentkezéskor kapott adatok eltárolására és a megfelelő hívások bearer tokennel való felparaméterezésére.
+
+### config
+A felhasznált téma és a színkonstansok  fájlja található a mappában.
+
+### exceptions
+Az custom kivételek osztályai találhatók ebben a mappában.
+
+### models
+Az alkalmazásban használt különböző modellek mappája.
+
+### models
 
 
 # Működés
