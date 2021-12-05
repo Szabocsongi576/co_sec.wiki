@@ -5,6 +5,7 @@ Egy mobilapplikáció elkészítését választottuk a lehetőségek közül. Az
 # Alkalmazás felépítés
 
 ![image](https://user-images.githubusercontent.com/47359412/144765373-1b8f9e8c-1f9d-4184-b253-7307b58f64c0.png)
+
 _Flutter projekt felépítése_
 
 
