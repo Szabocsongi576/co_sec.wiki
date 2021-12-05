@@ -33,7 +33,14 @@ Az custom kivételek osztályai találhatók ebben a mappában.
 ### models
 Az alkalmazásban használt különböző modellek mappája.
 
-### models
+### routes
+A navigációt elősegítő osztályok itt találhatóak.
+
+### services
+Szervizosztályok a különböző külső folyamatok kiszervezésére.
+
+### **stores**
+Ezekben az osztályokban történik az adatok kezelése, vezérlésére. A megjelenítés ezen osztályok tagjaihoz van kapcsolva.
 
 
 # Működés
