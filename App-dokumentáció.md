@@ -11,7 +11,7 @@ _Flutter projekt felépítése_
 ## Fő tartalmi elemek:
 * android, ios : Ezek a mappák tartalmazzák a platformspecifikus natív kódot. (Jelen esetben nem kellett módosítani jelentősen)
 * assets: Az erőforrásfájlok itt találhatóak, azaz a nyelvi fájl(ok), a képek illetve az api konfigurációs fájlja is.
-* **lib**: Az alkalmazás közös kódbázisa ebben a mappában található.
+* **lib: Az alkalmazás közös kódbázisa ebben a mappában található.**
 * test: Különböző teszteket tartalmaz.
 * pubspec.yaml: Ebben a fájlban találhatók meg az app különböző metainformációi (pl: függőségek importja, verzió, erőforrások importjai stb.)
 
@@ -45,5 +45,15 @@ Ezekben az osztályokban történik az adatok kezelése, vezérlésére. A megje
 ### ui
 Ezek pedig a megjelenítésért felelős osztályok.
 
+# Biztonság
 
-# Működés
+## Validáció
+Minden form jellegű mezőnél kliensoldali validációt alkalmaztunk. A legtöbb esetben azt vizsgáltuk meg, hogy az adott mező tartalmaz-e értéket, viszont például az email mezőt tüzetesebben megvizsgáltuk, hogy érvényes email címet használt-e a felhasználó.
+
+## Engedélyek
+Két szerepkörre osztottuk a felhasználók csoportját. A sima felhasználónak kevesebb dologhoz van engedélye, mint az Admin felhasználónak. Ennek fényében az egyszerű felhasználó olykor nem lát különböző felületeket, vagy nem éri el az adott oldalakat.
+
+# Felhasználói felület
+
+
+
