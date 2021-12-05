@@ -51,9 +51,21 @@ Ezek pedig a megjelenítésért felelős osztályok.
 Minden form jellegű mezőnél kliensoldali validációt alkalmaztunk. A legtöbb esetben azt vizsgáltuk meg, hogy az adott mező tartalmaz-e értéket, viszont például az email mezőt tüzetesebben megvizsgáltuk, hogy érvényes email címet használt-e a felhasználó.
 
 ## Engedélyek
-Két szerepkörre osztottuk a felhasználók csoportját. A sima felhasználónak kevesebb dologhoz van engedélye, mint az Admin felhasználónak. Ennek fényében az egyszerű felhasználó olykor nem lát különböző felületeket, vagy nem éri el az adott oldalakat.
+Két szerepkörre osztottuk a felhasználók csoportját. A sima felhasználónak kevesebb dologhoz van engedélye, mint az Admin felhasználónak. Ennek fényében az egyszerű felhasználó olykor nem lát különböző felületeket, vagy nem éri el az adott oldalakat. Ezen felül lehetőség van bejelentkezés nélkül is használni az alkalmazást, így a be nem jelentkezett felhasználók kisebb jogkörrel rendelkeznek a bejelentkezetteknél.
 
 # Felhasználói felület
 
+![263752865_433047261729299_4659489313610528830_n](https://user-images.githubusercontent.com/47359412/144767211-8b1daf87-f53c-414a-b9b0-8c1a52604343.jpg)
+![263331603_1076631982912300_3665860690106997940_n](https://user-images.githubusercontent.com/47359412/144767220-de30778a-8b67-4e4d-aa45-96a475d3b441.jpg)
 
+_Autentikációs képernyők_
+
+![263525549_580291099708638_6797650536540324035_n](https://user-images.githubusercontent.com/47359412/144767221-086900e4-8e02-4dc5-8c11-341d6517b1e9.jpg)
+![263093214_344183174179561_9142161983606124321_n](https://user-images.githubusercontent.com/47359412/144767213-96275917-2e34-4c1e-83a0-6e11442a71a5.jpg)
+
+_Kereső és részletes nézete_
+
+![263164344_245734887507834_4878441144388638186_n](https://user-images.githubusercontent.com/47359412/144767217-63930eed-64f4-4758-a809-194750d12efe.jpg)
+
+_Felhasználók listája_
 
